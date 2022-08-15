@@ -4,3 +4,4 @@
 * [1Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-1)
 * [2Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-2)
 * [3Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-3)
+* [4Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-4)
