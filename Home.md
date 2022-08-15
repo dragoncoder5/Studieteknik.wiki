@@ -2,3 +2,4 @@
 ### Målpind: [Se målpind](https://github.com/dragoncoder5/Studieteknik/wiki/M%C3%A5lpind)
 ### Mark Down[Tutorial](https://www.markdowntutorial.com/)
 * [1Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-1)
+* [2Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-2)
