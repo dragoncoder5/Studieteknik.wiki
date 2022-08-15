@@ -7,3 +7,4 @@
 * [4Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-4)
 * [5Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-5)
 * [6Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-6)
+* [7Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-7)
