@@ -3,3 +3,4 @@
 ### Mark Down[Tutorial](https://www.markdowntutorial.com/)
 * [1Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-1)
 * [2Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-2)
+* [3Screenshot](https://github.com/dragoncoder5/Studieteknik/wiki/Billede-3)
