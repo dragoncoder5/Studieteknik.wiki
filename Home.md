@@ -21,6 +21,10 @@
 
 #### Et stort gaming firma skal udvikle et nyt spil til spilmarked som firmaet forventer at blive rigtigt populært
 
+Her ville jeg bruge agile da brugerens input er meget vigtigt for success på spilmarkedet.
+
+#### Firmaet skal udvikle en app som en udvalgt gruppe af befolkningen skal anvende.
+  Firmaet har afgjort at bruge selv skal lære denne app så til mig betyder det at de bruger vandfaldsmodellen men jeg ville dog have brugt agile selv vis jeg skulle lave denne app.
 
 # UML
 [UseCase](https://github.com/LoQhu/Studieteknik/wiki/UseCase)
