@@ -18,3 +18,7 @@
 ## Softwareudvikling
 *   Jeg eller firmaet
 
+
+#UML
+[UseCase](https://github.com/LoQhu/Studieteknik/wiki/UseCase)
+[WireFrame](https://github.com/LoQhu/Studieteknik/wiki/WireFrame)
