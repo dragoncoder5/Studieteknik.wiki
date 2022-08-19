@@ -28,7 +28,7 @@ Her ville jeg bruge agile da brugerens input er meget vigtigt for success på sp
 
 
 
-## Værktøjer i agile man kan bruge i vandfaldsmodellen
+### Værktøjer i agile man kan bruge i vandfaldsmodellen
 
 Jeg ville bruge kanban fra agile til at bedre manage mit vandfaldsmodel project da det giver et langt bedre overblik og ville implementere dette i analyse fase i vandfaldsmodllen
 
