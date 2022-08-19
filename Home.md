@@ -16,7 +16,10 @@
 
 
 ## Softwareudvikling
-*   Jeg eller firmaet
+#### Jeg eller firmaet udvikler software til eget internt brug.
+  Jeg ville bruge vandfaldsmodellen da der kun er en udvikler på projektet og der ikke er angivet noget der ville få mig til at bruge agile.
+
+#### Et stort gaming firma skal udvikle et nyt spil til spilmarked som firmaet forventer at blive rigtigt populært
 
 
 # UML
