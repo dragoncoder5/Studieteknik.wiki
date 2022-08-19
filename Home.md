@@ -16,5 +16,5 @@
 
 
 ## Softwareudvikling
-*   
+*   Jeg eller firmaet
 
