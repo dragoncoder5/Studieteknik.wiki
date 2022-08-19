@@ -20,5 +20,6 @@
 
 
 # UML
-  [UseCase](https://github.com/LoQhu/Studieteknik/wiki/UseCase)
-  [WireFrame](https://github.com/LoQhu/Studieteknik/wiki/WireFrame)
+[UseCase](https://github.com/LoQhu/Studieteknik/wiki/UseCase)
+
+[WireFrame](https://github.com/LoQhu/Studieteknik/wiki/WireFrame)
