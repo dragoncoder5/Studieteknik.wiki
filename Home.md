@@ -26,6 +26,12 @@ Her ville jeg bruge agile da brugerens input er meget vigtigt for success på sp
 #### Firmaet skal udvikle en app som en udvalgt gruppe af befolkningen skal anvende.
   Firmaet har afgjort at brugeren selv skal lære denne app så til mig betyder det at de bruger vandfaldsmodellen, jeg ville dog have brugt agile selv vis jeg skulle lave denne app.
 
+
+
+## Værktøjer i agile man kan bruge i vandfaldsmodellen
+
+Jeg ville bruge kanban fra agile til at bedre manage mit vandfaldsmodel project da det giver et langt bedre overblik og ville implementere dette i analyse fase i vandfaldsmodllen
+
 # UML
 [UseCase](https://github.com/LoQhu/Studieteknik/wiki/UseCase)
 
